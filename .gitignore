@@ -1,0 +1,37 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle files
+.gradle/
+**/build/
+
+# Kotlin compiler cache
+.kotlin/
+
+# Local configuration (SDK path & secrets like GEMINI_API_KEY)
+/local.properties
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+.aiexclude
+*.iml
+/captures
+.externalNativeBuild
+.cxx
+
+# Logs & heap dumps
+*.log
+*.hprof
+
+# Keystores / signing configs
+*.jks
+*.keystore
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
